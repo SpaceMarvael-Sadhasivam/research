@@ -1,0 +1,1082 @@
+{
+  "files": [
+    "labeled/bn_1.mp3",
+    "labeled/bn_2.mp3",
+    "labeled/bn_3.mp3",
+    "labeled/de_1.mp3",
+    "labeled/de_2.mp3",
+    "labeled/de_3.mp3",
+    "labeled/en_1.mp3",
+    "labeled/en_2.mp3",
+    "labeled/en_3.mp3",
+    "labeled/es_1.mp3",
+    "labeled/es_2.mp3",
+    "labeled/es_3.mp3",
+    "labeled/fr_1.mp3",
+    "labeled/fr_2.mp3",
+    "labeled/fr_3.mp3",
+    "labeled/hi_1.mp3",
+    "labeled/hi_2.mp3",
+    "labeled/hi_3.mp3",
+    "labeled/ja_1.mp3",
+    "labeled/ja_2.mp3",
+    "labeled/ja_3.mp3",
+    "labeled/kn_1.mp3",
+    "labeled/kn_2.mp3",
+    "labeled/kn_3.mp3",
+    "labeled/ko_1.mp3",
+    "labeled/ko_2.mp3",
+    "labeled/ko_3.mp3",
+    "labeled/ml_1.mp3",
+    "labeled/ml_2.mp3",
+    "labeled/ml_3.mp3",
+    "labeled/ta_1.mp3",
+    "labeled/ta_2.mp3",
+    "labeled/ta_3.mp3",
+    "labeled/te_1.mp3",
+    "labeled/te_2.mp3",
+    "labeled/te_3.mp3"
+  ],
+  "per_model": {
+    "speechbrain/lang-id-voxlingua107-ecapa": {
+      "labeled/bn_1.mp3": {
+        "file": "labeled/bn_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "bn: Bengali",
+        "confidence": 0.99991774559021,
+        "inference_seconds": 0.569446000008611,
+        "device": "cpu"
+      },
+      "labeled/bn_2.mp3": {
+        "file": "labeled/bn_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "bn: Bengali",
+        "confidence": 0.9999644756317139,
+        "inference_seconds": 0.4374443999840878,
+        "device": "cpu"
+      },
+      "labeled/bn_3.mp3": {
+        "file": "labeled/bn_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "bn: Bengali",
+        "confidence": 0.9999992847442627,
+        "inference_seconds": 0.4412575000023935,
+        "device": "cpu"
+      },
+      "labeled/de_1.mp3": {
+        "file": "labeled/de_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "de: German",
+        "confidence": 0.9999994039535522,
+        "inference_seconds": 0.4426136999973096,
+        "device": "cpu"
+      },
+      "labeled/de_2.mp3": {
+        "file": "labeled/de_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "de: German",
+        "confidence": 0.9999986886978149,
+        "inference_seconds": 0.39326660000369884,
+        "device": "cpu"
+      },
+      "labeled/de_3.mp3": {
+        "file": "labeled/de_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "de: German",
+        "confidence": 1.0,
+        "inference_seconds": 0.45109539999975823,
+        "device": "cpu"
+      },
+      "labeled/en_1.mp3": {
+        "file": "labeled/en_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "en: English",
+        "confidence": 0.9991402626037598,
+        "inference_seconds": 0.3786934000090696,
+        "device": "cpu"
+      },
+      "labeled/en_2.mp3": {
+        "file": "labeled/en_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "en: English",
+        "confidence": 0.9999579191207886,
+        "inference_seconds": 0.3820768000150565,
+        "device": "cpu"
+      },
+      "labeled/en_3.mp3": {
+        "file": "labeled/en_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "en: English",
+        "confidence": 0.9996230602264404,
+        "inference_seconds": 0.3784447999787517,
+        "device": "cpu"
+      },
+      "labeled/es_1.mp3": {
+        "file": "labeled/es_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "es: Spanish",
+        "confidence": 0.799516499042511,
+        "inference_seconds": 0.46239970001624897,
+        "device": "cpu"
+      },
+      "labeled/es_2.mp3": {
+        "file": "labeled/es_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "gl: Galician",
+        "confidence": 0.5125247240066528,
+        "inference_seconds": 0.39018690001103096,
+        "device": "cpu"
+      },
+      "labeled/es_3.mp3": {
+        "file": "labeled/es_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "es: Spanish",
+        "confidence": 0.9776997566223145,
+        "inference_seconds": 0.4157234000158496,
+        "device": "cpu"
+      },
+      "labeled/fr_1.mp3": {
+        "file": "labeled/fr_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "fr: French",
+        "confidence": 0.9999990463256836,
+        "inference_seconds": 0.45501630002399907,
+        "device": "cpu"
+      },
+      "labeled/fr_2.mp3": {
+        "file": "labeled/fr_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "fr: French",
+        "confidence": 0.9999951124191284,
+        "inference_seconds": 0.41143239999655634,
+        "device": "cpu"
+      },
+      "labeled/fr_3.mp3": {
+        "file": "labeled/fr_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "fr: French",
+        "confidence": 0.9999604225158691,
+        "inference_seconds": 0.37542719999328256,
+        "device": "cpu"
+      },
+      "labeled/hi_1.mp3": {
+        "file": "labeled/hi_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "hi: Hindi",
+        "confidence": 0.9976454377174377,
+        "inference_seconds": 0.5127850999997463,
+        "device": "cpu"
+      },
+      "labeled/hi_2.mp3": {
+        "file": "labeled/hi_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "hi: Hindi",
+        "confidence": 0.9996318817138672,
+        "inference_seconds": 0.43541399997775443,
+        "device": "cpu"
+      },
+      "labeled/hi_3.mp3": {
+        "file": "labeled/hi_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "hi: Hindi",
+        "confidence": 0.9864115118980408,
+        "inference_seconds": 0.5077223000116646,
+        "device": "cpu"
+      },
+      "labeled/ja_1.mp3": {
+        "file": "labeled/ja_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ja: Japanese",
+        "confidence": 1.0,
+        "inference_seconds": 0.47889639998902567,
+        "device": "cpu"
+      },
+      "labeled/ja_2.mp3": {
+        "file": "labeled/ja_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ja: Japanese",
+        "confidence": 1.0,
+        "inference_seconds": 0.49455889998353086,
+        "device": "cpu"
+      },
+      "labeled/ja_3.mp3": {
+        "file": "labeled/ja_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ja: Japanese",
+        "confidence": 1.0,
+        "inference_seconds": 0.5114958000194747,
+        "device": "cpu"
+      },
+      "labeled/kn_1.mp3": {
+        "file": "labeled/kn_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "kn: Kannada",
+        "confidence": 0.9999974966049194,
+        "inference_seconds": 0.5559794000000693,
+        "device": "cpu"
+      },
+      "labeled/kn_2.mp3": {
+        "file": "labeled/kn_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "kn: Kannada",
+        "confidence": 0.9999711513519287,
+        "inference_seconds": 0.46857339999405667,
+        "device": "cpu"
+      },
+      "labeled/kn_3.mp3": {
+        "file": "labeled/kn_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "kn: Kannada",
+        "confidence": 0.9999971389770508,
+        "inference_seconds": 0.4808737999992445,
+        "device": "cpu"
+      },
+      "labeled/ko_1.mp3": {
+        "file": "labeled/ko_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ko: Korean",
+        "confidence": 1.0,
+        "inference_seconds": 0.42542349998257123,
+        "device": "cpu"
+      },
+      "labeled/ko_2.mp3": {
+        "file": "labeled/ko_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ko: Korean",
+        "confidence": 1.0,
+        "inference_seconds": 0.41191260001505725,
+        "device": "cpu"
+      },
+      "labeled/ko_3.mp3": {
+        "file": "labeled/ko_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ko: Korean",
+        "confidence": 1.0,
+        "inference_seconds": 0.4407070000015665,
+        "device": "cpu"
+      },
+      "labeled/ml_1.mp3": {
+        "file": "labeled/ml_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ml: Malayalam",
+        "confidence": 0.9998449087142944,
+        "inference_seconds": 0.48513300000922754,
+        "device": "cpu"
+      },
+      "labeled/ml_2.mp3": {
+        "file": "labeled/ml_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ml: Malayalam",
+        "confidence": 0.9999977350234985,
+        "inference_seconds": 0.4160533999965992,
+        "device": "cpu"
+      },
+      "labeled/ml_3.mp3": {
+        "file": "labeled/ml_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ml: Malayalam",
+        "confidence": 0.9999871253967285,
+        "inference_seconds": 0.47122599999420345,
+        "device": "cpu"
+      },
+      "labeled/ta_1.mp3": {
+        "file": "labeled/ta_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ta: Tamil",
+        "confidence": 0.9999663829803467,
+        "inference_seconds": 0.4804748999886215,
+        "device": "cpu"
+      },
+      "labeled/ta_2.mp3": {
+        "file": "labeled/ta_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ta: Tamil",
+        "confidence": 0.9999772310256958,
+        "inference_seconds": 0.4618793999834452,
+        "device": "cpu"
+      },
+      "labeled/ta_3.mp3": {
+        "file": "labeled/ta_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "ta: Tamil",
+        "confidence": 0.9999734163284302,
+        "inference_seconds": 0.5188390999974217,
+        "device": "cpu"
+      },
+      "labeled/te_1.mp3": {
+        "file": "labeled/te_1.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "te: Telugu",
+        "confidence": 0.999037504196167,
+        "inference_seconds": 0.5159139999886975,
+        "device": "cpu"
+      },
+      "labeled/te_2.mp3": {
+        "file": "labeled/te_2.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "te: Telugu",
+        "confidence": 0.9999943971633911,
+        "inference_seconds": 0.49487199998111464,
+        "device": "cpu"
+      },
+      "labeled/te_3.mp3": {
+        "file": "labeled/te_3.mp3",
+        "model": "speechbrain/lang-id-voxlingua107-ecapa",
+        "top1_label": "te: Telugu",
+        "confidence": 0.9999954700469971,
+        "inference_seconds": 0.5222921000095084,
+        "device": "cpu"
+      }
+    },
+    "facebook/mms-lid-256": {
+      "labeled/bn_1.mp3": {
+        "file": "labeled/bn_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "ben",
+        "confidence": 0.9998831748962402,
+        "inference_seconds": 29.58129070000723,
+        "device": "cpu"
+      },
+      "labeled/bn_2.mp3": {
+        "file": "labeled/bn_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "ben",
+        "confidence": 0.9998441934585571,
+        "inference_seconds": 15.260746200016001,
+        "device": "cpu"
+      },
+      "labeled/bn_3.mp3": {
+        "file": "labeled/bn_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "ben",
+        "confidence": 0.9998984336853027,
+        "inference_seconds": 15.499216800002614,
+        "device": "cpu"
+      },
+      "labeled/de_1.mp3": {
+        "file": "labeled/de_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "deu",
+        "confidence": 0.9995591044425964,
+        "inference_seconds": 15.401645300007658,
+        "device": "cpu"
+      },
+      "labeled/de_2.mp3": {
+        "file": "labeled/de_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "deu",
+        "confidence": 0.9995869994163513,
+        "inference_seconds": 14.732425299996976,
+        "device": "cpu"
+      },
+      "labeled/de_3.mp3": {
+        "file": "labeled/de_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "deu",
+        "confidence": 0.999618649482727,
+        "inference_seconds": 14.97224059997825,
+        "device": "cpu"
+      },
+      "labeled/en_1.mp3": {
+        "file": "labeled/en_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "eng",
+        "confidence": 0.997556209564209,
+        "inference_seconds": 14.45687269998598,
+        "device": "cpu"
+      },
+      "labeled/en_2.mp3": {
+        "file": "labeled/en_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "eng",
+        "confidence": 0.9963932633399963,
+        "inference_seconds": 13.669337600003928,
+        "device": "cpu"
+      },
+      "labeled/en_3.mp3": {
+        "file": "labeled/en_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "eng",
+        "confidence": 0.9971274733543396,
+        "inference_seconds": 14.645056599983945,
+        "device": "cpu"
+      },
+      "labeled/es_1.mp3": {
+        "file": "labeled/es_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "spa",
+        "confidence": 0.9971609115600586,
+        "inference_seconds": 14.708883299987065,
+        "device": "cpu"
+      },
+      "labeled/es_2.mp3": {
+        "file": "labeled/es_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "spa",
+        "confidence": 0.9820958375930786,
+        "inference_seconds": 13.877015400008531,
+        "device": "cpu"
+      },
+      "labeled/es_3.mp3": {
+        "file": "labeled/es_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "spa",
+        "confidence": 0.996956467628479,
+        "inference_seconds": 13.234223200008273,
+        "device": "cpu"
+      },
+      "labeled/fr_1.mp3": {
+        "file": "labeled/fr_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "fra",
+        "confidence": 0.999874472618103,
+        "inference_seconds": 14.277100600011181,
+        "device": "cpu"
+      },
+      "labeled/fr_2.mp3": {
+        "file": "labeled/fr_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "fra",
+        "confidence": 0.9998620748519897,
+        "inference_seconds": 9.449750700005097,
+        "device": "cpu"
+      },
+      "labeled/fr_3.mp3": {
+        "file": "labeled/fr_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "fra",
+        "confidence": 0.9998583793640137,
+        "inference_seconds": 7.2740668000187725,
+        "device": "cpu"
+      },
+      "labeled/hi_1.mp3": {
+        "file": "labeled/hi_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "hin",
+        "confidence": 0.999422550201416,
+        "inference_seconds": 8.93340020001051,
+        "device": "cpu"
+      },
+      "labeled/hi_2.mp3": {
+        "file": "labeled/hi_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "hin",
+        "confidence": 0.9991610050201416,
+        "inference_seconds": 7.642732699983753,
+        "device": "cpu"
+      },
+      "labeled/hi_3.mp3": {
+        "file": "labeled/hi_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "hin",
+        "confidence": 0.9985585808753967,
+        "inference_seconds": 8.37359689999721,
+        "device": "cpu"
+      },
+      "labeled/ja_1.mp3": {
+        "file": "labeled/ja_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "jpn",
+        "confidence": 0.9998449087142944,
+        "inference_seconds": 8.37315800000215,
+        "device": "cpu"
+      },
+      "labeled/ja_2.mp3": {
+        "file": "labeled/ja_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "jpn",
+        "confidence": 0.9998513460159302,
+        "inference_seconds": 7.791597700008424,
+        "device": "cpu"
+      },
+      "labeled/ja_3.mp3": {
+        "file": "labeled/ja_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "jpn",
+        "confidence": 0.9998549222946167,
+        "inference_seconds": 8.444737599988002,
+        "device": "cpu"
+      },
+      "labeled/kn_1.mp3": {
+        "file": "labeled/kn_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kan",
+        "confidence": 0.9998165965080261,
+        "inference_seconds": 8.61570870000287,
+        "device": "cpu"
+      },
+      "labeled/kn_2.mp3": {
+        "file": "labeled/kn_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kan",
+        "confidence": 0.9998103976249695,
+        "inference_seconds": 7.705668800015701,
+        "device": "cpu"
+      },
+      "labeled/kn_3.mp3": {
+        "file": "labeled/kn_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kan",
+        "confidence": 0.9997777342796326,
+        "inference_seconds": 9.765230299992254,
+        "device": "cpu"
+      },
+      "labeled/ko_1.mp3": {
+        "file": "labeled/ko_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kor",
+        "confidence": 0.9999181032180786,
+        "inference_seconds": 8.334169299982022,
+        "device": "cpu"
+      },
+      "labeled/ko_2.mp3": {
+        "file": "labeled/ko_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kor",
+        "confidence": 0.9999076128005981,
+        "inference_seconds": 6.939252300013322,
+        "device": "cpu"
+      },
+      "labeled/ko_3.mp3": {
+        "file": "labeled/ko_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "kor",
+        "confidence": 0.9999134540557861,
+        "inference_seconds": 9.830766200000653,
+        "device": "cpu"
+      },
+      "labeled/ml_1.mp3": {
+        "file": "labeled/ml_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "mal",
+        "confidence": 0.9997912049293518,
+        "inference_seconds": 13.009294599993154,
+        "device": "cpu"
+      },
+      "labeled/ml_2.mp3": {
+        "file": "labeled/ml_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "mal",
+        "confidence": 0.9997945427894592,
+        "inference_seconds": 13.716358699981356,
+        "device": "cpu"
+      },
+      "labeled/ml_3.mp3": {
+        "file": "labeled/ml_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "mal",
+        "confidence": 0.9998136162757874,
+        "inference_seconds": 14.766675799997756,
+        "device": "cpu"
+      },
+      "labeled/ta_1.mp3": {
+        "file": "labeled/ta_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tam",
+        "confidence": 0.9993040561676025,
+        "inference_seconds": 15.480233500013128,
+        "device": "cpu"
+      },
+      "labeled/ta_2.mp3": {
+        "file": "labeled/ta_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tam",
+        "confidence": 0.998979389667511,
+        "inference_seconds": 13.955318599997554,
+        "device": "cpu"
+      },
+      "labeled/ta_3.mp3": {
+        "file": "labeled/ta_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tam",
+        "confidence": 0.999545156955719,
+        "inference_seconds": 15.425391299999319,
+        "device": "cpu"
+      },
+      "labeled/te_1.mp3": {
+        "file": "labeled/te_1.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tel",
+        "confidence": 0.9998008608818054,
+        "inference_seconds": 14.704213399993023,
+        "device": "cpu"
+      },
+      "labeled/te_2.mp3": {
+        "file": "labeled/te_2.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tel",
+        "confidence": 0.9997095465660095,
+        "inference_seconds": 12.907616099982988,
+        "device": "cpu"
+      },
+      "labeled/te_3.mp3": {
+        "file": "labeled/te_3.mp3",
+        "model": "facebook/mms-lid-256",
+        "top1_label": "tel",
+        "confidence": 0.9998679161071777,
+        "inference_seconds": 12.58852749998914,
+        "device": "cpu"
+      }
+    },
+    "facebook/mms-lid-1024": {
+      "labeled/bn_1.mp3": {
+        "file": "labeled/bn_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "ben",
+        "confidence": 0.999309778213501,
+        "inference_seconds": 24.08238199999323,
+        "device": "cpu"
+      },
+      "labeled/bn_2.mp3": {
+        "file": "labeled/bn_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "ben",
+        "confidence": 0.999233603477478,
+        "inference_seconds": 16.640587600006256,
+        "device": "cpu"
+      },
+      "labeled/bn_3.mp3": {
+        "file": "labeled/bn_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "ben",
+        "confidence": 0.9993520379066467,
+        "inference_seconds": 13.324021599983098,
+        "device": "cpu"
+      },
+      "labeled/de_1.mp3": {
+        "file": "labeled/de_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "deu",
+        "confidence": 0.9989809393882751,
+        "inference_seconds": 13.624804899998708,
+        "device": "cpu"
+      },
+      "labeled/de_2.mp3": {
+        "file": "labeled/de_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "deu",
+        "confidence": 0.9988736510276794,
+        "inference_seconds": 14.209434299991699,
+        "device": "cpu"
+      },
+      "labeled/de_3.mp3": {
+        "file": "labeled/de_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "deu",
+        "confidence": 0.998781144618988,
+        "inference_seconds": 14.821182599989697,
+        "device": "cpu"
+      },
+      "labeled/en_1.mp3": {
+        "file": "labeled/en_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "eng",
+        "confidence": 0.999035120010376,
+        "inference_seconds": 12.60970569998608,
+        "device": "cpu"
+      },
+      "labeled/en_2.mp3": {
+        "file": "labeled/en_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "eng",
+        "confidence": 0.9991395473480225,
+        "inference_seconds": 11.715463999978965,
+        "device": "cpu"
+      },
+      "labeled/en_3.mp3": {
+        "file": "labeled/en_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "eng",
+        "confidence": 0.9990741014480591,
+        "inference_seconds": 9.074741000018548,
+        "device": "cpu"
+      },
+      "labeled/es_1.mp3": {
+        "file": "labeled/es_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "spa",
+        "confidence": 0.996039628982544,
+        "inference_seconds": 7.362215000001015,
+        "device": "cpu"
+      },
+      "labeled/es_2.mp3": {
+        "file": "labeled/es_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "spa",
+        "confidence": 0.9859195947647095,
+        "inference_seconds": 5.938114999997197,
+        "device": "cpu"
+      },
+      "labeled/es_3.mp3": {
+        "file": "labeled/es_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "spa",
+        "confidence": 0.9943548440933228,
+        "inference_seconds": 6.185341000003973,
+        "device": "cpu"
+      },
+      "labeled/fr_1.mp3": {
+        "file": "labeled/fr_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "fra",
+        "confidence": 0.9996088147163391,
+        "inference_seconds": 6.470220899995184,
+        "device": "cpu"
+      },
+      "labeled/fr_2.mp3": {
+        "file": "labeled/fr_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "fra",
+        "confidence": 0.999613344669342,
+        "inference_seconds": 6.0901730000041425,
+        "device": "cpu"
+      },
+      "labeled/fr_3.mp3": {
+        "file": "labeled/fr_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "fra",
+        "confidence": 0.9996336698532104,
+        "inference_seconds": 5.700043299992103,
+        "device": "cpu"
+      },
+      "labeled/hi_1.mp3": {
+        "file": "labeled/hi_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "hin",
+        "confidence": 0.994327962398529,
+        "inference_seconds": 8.278482699999586,
+        "device": "cpu"
+      },
+      "labeled/hi_2.mp3": {
+        "file": "labeled/hi_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "hin",
+        "confidence": 0.9944126009941101,
+        "inference_seconds": 6.878755599987926,
+        "device": "cpu"
+      },
+      "labeled/hi_3.mp3": {
+        "file": "labeled/hi_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "hin",
+        "confidence": 0.9920861124992371,
+        "inference_seconds": 7.443610400019679,
+        "device": "cpu"
+      },
+      "labeled/ja_1.mp3": {
+        "file": "labeled/ja_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "jpn",
+        "confidence": 0.998534083366394,
+        "inference_seconds": 7.12252959999023,
+        "device": "cpu"
+      },
+      "labeled/ja_2.mp3": {
+        "file": "labeled/ja_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "jpn",
+        "confidence": 0.99846351146698,
+        "inference_seconds": 6.741351600008784,
+        "device": "cpu"
+      },
+      "labeled/ja_3.mp3": {
+        "file": "labeled/ja_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "jpn",
+        "confidence": 0.9982349872589111,
+        "inference_seconds": 7.241172000009101,
+        "device": "cpu"
+      },
+      "labeled/kn_1.mp3": {
+        "file": "labeled/kn_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kan",
+        "confidence": 0.998613715171814,
+        "inference_seconds": 7.190007600001991,
+        "device": "cpu"
+      },
+      "labeled/kn_2.mp3": {
+        "file": "labeled/kn_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kan",
+        "confidence": 0.9979530572891235,
+        "inference_seconds": 6.952547799999593,
+        "device": "cpu"
+      },
+      "labeled/kn_3.mp3": {
+        "file": "labeled/kn_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kan",
+        "confidence": 0.9980502128601074,
+        "inference_seconds": 7.436975400021765,
+        "device": "cpu"
+      },
+      "labeled/ko_1.mp3": {
+        "file": "labeled/ko_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kor",
+        "confidence": 0.9995133876800537,
+        "inference_seconds": 6.71004589999211,
+        "device": "cpu"
+      },
+      "labeled/ko_2.mp3": {
+        "file": "labeled/ko_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kor",
+        "confidence": 0.9994742274284363,
+        "inference_seconds": 6.188571400009096,
+        "device": "cpu"
+      },
+      "labeled/ko_3.mp3": {
+        "file": "labeled/ko_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "kor",
+        "confidence": 0.9994933605194092,
+        "inference_seconds": 6.315191700006835,
+        "device": "cpu"
+      },
+      "labeled/ml_1.mp3": {
+        "file": "labeled/ml_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "mal",
+        "confidence": 0.9991940855979919,
+        "inference_seconds": 7.1671633000078145,
+        "device": "cpu"
+      },
+      "labeled/ml_2.mp3": {
+        "file": "labeled/ml_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "mal",
+        "confidence": 0.9992609620094299,
+        "inference_seconds": 6.125388299988117,
+        "device": "cpu"
+      },
+      "labeled/ml_3.mp3": {
+        "file": "labeled/ml_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "mal",
+        "confidence": 0.9992008805274963,
+        "inference_seconds": 6.816257900005439,
+        "device": "cpu"
+      },
+      "labeled/ta_1.mp3": {
+        "file": "labeled/ta_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tam",
+        "confidence": 0.9987357258796692,
+        "inference_seconds": 7.103574700013269,
+        "device": "cpu"
+      },
+      "labeled/ta_2.mp3": {
+        "file": "labeled/ta_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tam",
+        "confidence": 0.9982814788818359,
+        "inference_seconds": 7.005085999990115,
+        "device": "cpu"
+      },
+      "labeled/ta_3.mp3": {
+        "file": "labeled/ta_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tam",
+        "confidence": 0.9989301562309265,
+        "inference_seconds": 7.47127380000893,
+        "device": "cpu"
+      },
+      "labeled/te_1.mp3": {
+        "file": "labeled/te_1.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tel",
+        "confidence": 0.9978950023651123,
+        "inference_seconds": 6.934485100005986,
+        "device": "cpu"
+      },
+      "labeled/te_2.mp3": {
+        "file": "labeled/te_2.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tel",
+        "confidence": 0.9980047345161438,
+        "inference_seconds": 6.764621000009356,
+        "device": "cpu"
+      },
+      "labeled/te_3.mp3": {
+        "file": "labeled/te_3.mp3",
+        "model": "facebook/mms-lid-1024",
+        "top1_label": "tel",
+        "confidence": 0.9977144002914429,
+        "inference_seconds": 7.079779699997744,
+        "device": "cpu"
+      }
+    }
+  },
+  "accuracy": {
+    "en": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "hi": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "ta": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "te": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "kn": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "ml": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "bn": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "fr": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "de": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "es": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        2,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "ko": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    },
+    "ja": {
+      "speechbrain/lang-id-voxlingua107-ecapa": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-256": [
+        3,
+        3
+      ],
+      "facebook/mms-lid-1024": [
+        3,
+        3
+      ]
+    }
+  }
+}

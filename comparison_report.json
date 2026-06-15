@@ -1,0 +1,1066 @@
+{
+  "forward": {
+    "aggregate": {
+      "Helsinki-NLP": {
+        "n_success": 11,
+        "n_total": 11,
+        "avg_BLEU": 14.476909090909091,
+        "avg_chrF++": 34.02790909090909,
+        "avg_TER": 512.951,
+        "avg_sent_per_s": 0.7701818181818182,
+        "avg_p50_s": 1.3454363636363635,
+        "avg_RAM_MB": 13.709090909090905,
+        "avg_size_MB": 167.83636363636364,
+        "avg_load_s": 6.422545454545454
+      },
+      "NLLB-200": {
+        "n_success": 11,
+        "n_total": 11,
+        "avg_BLEU": 29.700454545454548,
+        "avg_chrF++": 48.30945454545454,
+        "avg_TER": 187.82136363636366,
+        "avg_sent_per_s": 0.14945454545454545,
+        "avg_p50_s": 6.015109090909091,
+        "avg_RAM_MB": 2979.5545454545454,
+        "avg_size_MB": 2354.3,
+        "avg_load_s": 6.209
+      },
+      "ArgosTranslate": {
+        "n_success": 7,
+        "n_total": 11,
+        "avg_BLEU": 21.460285714285714,
+        "avg_chrF++": 38.538714285714285,
+        "avg_TER": 97.90957142857143,
+        "avg_sent_per_s": 1.965857142857143,
+        "avg_p50_s": 0.6187285714285714,
+        "avg_RAM_MB": 134.3,
+        "avg_size_MB": 102.97142857142856,
+        "avg_load_s": 2.463285714285714
+      }
+    },
+    "per_language": {
+      "hi": {
+        "Helsinki-NLP": {
+          "language": "hi",
+          "language_name": "Hindi",
+          "model": "Helsinki-NLP/opus-mt-en-hi",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 7.934,
+            "model_size_MB": 145.8,
+            "n_sentences": 18,
+            "total_time_s": 11.355,
+            "throughput_sent_per_s": 1.585,
+            "throughput_tok_per_s": 94.1,
+            "latency_per_sent_s": {
+              "mean": 0.6308,
+              "p50": 0.5485,
+              "p95": 1.0981,
+              "p99": 1.5916,
+              "min": 0.3284,
+              "max": 1.7149
+            },
+            "peak_VRAM_MB": 169.6,
+            "RAM_delta_MB": 685.4,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 0.381,
+            "chrF++": 10.224,
+            "TER": 124.793,
+            "ref_type": "gold",
+            "n_pairs": 14
+          }
+        },
+        "NLLB-200": {
+          "language": "hi",
+          "language_name": "Hindi",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "hin_Deva",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 105.728,
+            "throughput_sent_per_s": 0.17,
+            "throughput_tok_per_s": 11.2,
+            "latency_per_sent_s": {
+              "mean": 5.8738,
+              "p50": 5.724,
+              "p95": 8.6637,
+              "p99": 12.3219,
+              "min": 3.0932,
+              "max": 13.2364
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2946.7,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 0.398,
+            "chrF++": 10.422,
+            "TER": 124.628,
+            "ref_type": "gold",
+            "n_pairs": 14
+          }
+        },
+        "ArgosTranslate": {
+          "language": "hi",
+          "language_name": "Hindi",
+          "model": "argos-en-hi (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 3.568,
+            "install_time_s": 0.0,
+            "warmup_time_s": 3.568,
+            "model_size_MB": 113.6,
+            "n_sentences": 18,
+            "total_time_s": 4.853,
+            "throughput_sent_per_s": 3.709,
+            "latency_per_sent_s": {
+              "mean": 0.2696,
+              "p50": 0.2629,
+              "p95": 0.4046,
+              "p99": 0.4056,
+              "min": 0.0,
+              "max": 0.4059
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 279.8,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 0.419,
+            "chrF++": 11.009,
+            "TER": 125.785,
+            "ref_type": "gold",
+            "n_pairs": 14
+          }
+        }
+      },
+      "fr": {
+        "Helsinki-NLP": {
+          "language": "fr",
+          "language_name": "French",
+          "model": "Helsinki-NLP/opus-mt-en-fr",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 5.402,
+            "model_size_MB": 143.4,
+            "n_sentences": 18,
+            "total_time_s": 12.281,
+            "throughput_sent_per_s": 1.466,
+            "throughput_tok_per_s": 87.3,
+            "latency_per_sent_s": {
+              "mean": 0.6823,
+              "p50": 0.6372,
+              "p95": 1.0519,
+              "p99": 1.0605,
+              "min": 0.4436,
+              "max": 1.0627
+            },
+            "peak_VRAM_MB": 166.6,
+            "RAM_delta_MB": 12.2,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 56.886,
+            "chrF++": 72.966,
+            "TER": 31.867,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "fr",
+          "language_name": "French",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "fra_Latn",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 113.336,
+            "throughput_sent_per_s": 0.159,
+            "throughput_tok_per_s": 10.5,
+            "latency_per_sent_s": {
+              "mean": 6.2964,
+              "p50": 6.1196,
+              "p95": 9.6628,
+              "p99": 11.1437,
+              "min": 2.2197,
+              "max": 11.514
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2962.1,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 56.704,
+            "chrF++": 72.368,
+            "TER": 33.333,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "fr",
+          "language_name": "French",
+          "model": "argos-en-fr (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 1.191,
+            "install_time_s": 0.0,
+            "warmup_time_s": 1.191,
+            "model_size_MB": 80.1,
+            "n_sentences": 18,
+            "total_time_s": 4.971,
+            "throughput_sent_per_s": 3.621,
+            "latency_per_sent_s": {
+              "mean": 0.2762,
+              "p50": 0.2568,
+              "p95": 0.4728,
+              "p99": 0.5434,
+              "min": 0.0,
+              "max": 0.561
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 95.3,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 57.653,
+            "chrF++": 73.264,
+            "TER": 30.133,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        }
+      },
+      "de": {
+        "Helsinki-NLP": {
+          "language": "de",
+          "language_name": "German",
+          "model": "Helsinki-NLP/opus-mt-en-de",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 6.138,
+            "model_size_MB": 142.0,
+            "n_sentences": 18,
+            "total_time_s": 25.38,
+            "throughput_sent_per_s": 0.709,
+            "throughput_tok_per_s": 39.3,
+            "latency_per_sent_s": {
+              "mean": 1.41,
+              "p50": 1.2809,
+              "p95": 2.1381,
+              "p99": 2.7239,
+              "min": 0.8485,
+              "max": 2.8703
+            },
+            "peak_VRAM_MB": 164.7,
+            "RAM_delta_MB": -542.5,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 40.022,
+            "chrF++": 62.627,
+            "TER": 47.526,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "de",
+          "language_name": "German",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "deu_Latn",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 112.697,
+            "throughput_sent_per_s": 0.16,
+            "throughput_tok_per_s": 10.4,
+            "latency_per_sent_s": {
+              "mean": 6.2609,
+              "p50": 5.2516,
+              "p95": 10.3671,
+              "p99": 12.2018,
+              "min": 3.1294,
+              "max": 12.6605
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2957.5,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 43.084,
+            "chrF++": 63.376,
+            "TER": 44.922,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "de",
+          "language_name": "German",
+          "model": "argos-en-de (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 1.879,
+            "install_time_s": 0.0,
+            "warmup_time_s": 1.879,
+            "model_size_MB": 93.2,
+            "n_sentences": 18,
+            "total_time_s": 15.776,
+            "throughput_sent_per_s": 1.141,
+            "latency_per_sent_s": {
+              "mean": 0.8765,
+              "p50": 0.841,
+              "p95": 1.4477,
+              "p99": 1.7048,
+              "min": 0.0,
+              "max": 1.7691
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 81.0,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 37.124,
+            "chrF++": 59.437,
+            "TER": 48.958,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        }
+      },
+      "es": {
+        "Helsinki-NLP": {
+          "language": "es",
+          "language_name": "Spanish",
+          "model": "Helsinki-NLP/opus-mt-en-es",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 5.846,
+            "model_size_MB": 148.8,
+            "n_sentences": 18,
+            "total_time_s": 26.177,
+            "throughput_sent_per_s": 0.688,
+            "throughput_tok_per_s": 37.1,
+            "latency_per_sent_s": {
+              "mean": 1.4543,
+              "p50": 1.2174,
+              "p95": 2.6701,
+              "p99": 2.7157,
+              "min": 0.7206,
+              "max": 2.7271
+            },
+            "peak_VRAM_MB": 172.1,
+            "RAM_delta_MB": 19.7,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 1.515,
+            "chrF++": 21.076,
+            "TER": 98.705,
+            "ref_type": "gold",
+            "n_pairs": 16
+          }
+        },
+        "NLLB-200": {
+          "language": "es",
+          "language_name": "Spanish",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "spa_Latn",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 107.572,
+            "throughput_sent_per_s": 0.167,
+            "throughput_tok_per_s": 9.8,
+            "latency_per_sent_s": {
+              "mean": 5.9762,
+              "p50": 5.4252,
+              "p95": 8.7593,
+              "p99": 10.516,
+              "min": 3.1529,
+              "max": 10.9552
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2955.7,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 1.931,
+            "chrF++": 20.713,
+            "TER": 97.668,
+            "ref_type": "gold",
+            "n_pairs": 16
+          }
+        },
+        "ArgosTranslate": {
+          "language": "es",
+          "language_name": "Spanish",
+          "model": "argos-en-es (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 2.61,
+            "install_time_s": 0.0,
+            "warmup_time_s": 2.61,
+            "model_size_MB": 93.2,
+            "n_sentences": 18,
+            "total_time_s": 13.314,
+            "throughput_sent_per_s": 1.352,
+            "latency_per_sent_s": {
+              "mean": 0.7397,
+              "p50": 0.7273,
+              "p95": 1.1327,
+              "p99": 1.2331,
+              "min": 0.0,
+              "max": 1.2582
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 112.1,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 1.856,
+            "chrF++": 20.728,
+            "TER": 96.632,
+            "ref_type": "gold",
+            "n_pairs": 16
+          }
+        }
+      },
+      "bn": {
+        "Helsinki-NLP": {
+          "language": "bn",
+          "language_name": "Bengali",
+          "model": "Helsinki-NLP/opus-mt-en-inc",
+          "lang_token": ">>ben<<",
+          "performance": {
+            "load_time_s": 6.115,
+            "model_size_MB": 145.6,
+            "n_sentences": 18,
+            "total_time_s": 26.843,
+            "throughput_sent_per_s": 0.671,
+            "throughput_tok_per_s": 38.8,
+            "latency_per_sent_s": {
+              "mean": 1.4913,
+              "p50": 1.4616,
+              "p95": 2.4696,
+              "p99": 2.6049,
+              "min": 0.7109,
+              "max": 2.6388
+            },
+            "peak_VRAM_MB": 169.0,
+            "RAM_delta_MB": 8.7,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 17.951,
+            "chrF++": 44.334,
+            "TER": 66.568,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "bn",
+          "language_name": "Bengali",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "ben_Beng",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 130.673,
+            "throughput_sent_per_s": 0.138,
+            "throughput_tok_per_s": 9.0,
+            "latency_per_sent_s": {
+              "mean": 7.2596,
+              "p50": 7.5483,
+              "p95": 12.2862,
+              "p99": 12.6893,
+              "min": 2.7562,
+              "max": 12.7901
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2970.9,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 46.124,
+            "chrF++": 68.413,
+            "TER": 35.661,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "bn",
+          "language_name": "Bengali",
+          "model": "argos-en-bn (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 2.881,
+            "install_time_s": 0.0,
+            "warmup_time_s": 2.881,
+            "model_size_MB": 81.3,
+            "n_sentences": 18,
+            "total_time_s": 13.212,
+            "throughput_sent_per_s": 1.362,
+            "latency_per_sent_s": {
+              "mean": 0.734,
+              "p50": 0.7151,
+              "p95": 1.313,
+              "p99": 1.3481,
+              "min": 0.0,
+              "max": 1.3569
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 93.1,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 17.207,
+            "chrF++": 44.347,
+            "TER": 64.339,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        }
+      },
+      "ja": {
+        "Helsinki-NLP": {
+          "language": "ja",
+          "language_name": "Japanese",
+          "model": "Helsinki-NLP/opus-mt-en-jap",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 5.832,
+            "model_size_MB": 130.5,
+            "n_sentences": 18,
+            "total_time_s": 38.306,
+            "throughput_sent_per_s": 0.47,
+            "throughput_tok_per_s": 38.3,
+            "latency_per_sent_s": {
+              "mean": 2.1281,
+              "p50": 2.1651,
+              "p95": 2.7612,
+              "p99": 2.8584,
+              "min": 1.3257,
+              "max": 2.8827
+            },
+            "peak_VRAM_MB": 155.0,
+            "RAM_delta_MB": 5.6,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 0.0,
+            "chrF++": 6.598,
+            "TER": 4829.63,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "ja",
+          "language_name": "Japanese",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "jpn_Jpan",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 150.788,
+            "throughput_sent_per_s": 0.119,
+            "throughput_tok_per_s": 8.6,
+            "latency_per_sent_s": {
+              "mean": 8.3771,
+              "p50": 4.5679,
+              "p95": 17.1499,
+              "p99": 59.6771,
+              "min": 2.5555,
+              "max": 70.3089
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 3076.8,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 0.0,
+            "chrF++": 21.474,
+            "TER": 1411.111,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "ja",
+          "language_name": "Japanese",
+          "model": "argos-en-ja (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 2.576,
+            "install_time_s": 0.0,
+            "warmup_time_s": 2.576,
+            "model_size_MB": 129.7,
+            "n_sentences": 18,
+            "total_time_s": 12.83,
+            "throughput_sent_per_s": 1.403,
+            "latency_per_sent_s": {
+              "mean": 0.7128,
+              "p50": 0.6509,
+              "p95": 1.1666,
+              "p99": 1.1743,
+              "min": 0.0,
+              "max": 1.1762
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 141.1,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 0.0,
+            "chrF++": 29.99,
+            "TER": 229.63,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        }
+      },
+      "ko": {
+        "Helsinki-NLP": {
+          "language": "ko",
+          "language_name": "Korean",
+          "model": "Helsinki-NLP/opus-mt-tc-big-en-ko",
+          "lang_token": null,
+          "performance": {
+            "load_time_s": 10.773,
+            "model_size_MB": 402.9,
+            "n_sentences": 18,
+            "total_time_s": 37.208,
+            "throughput_sent_per_s": 0.484,
+            "throughput_tok_per_s": 41.9,
+            "latency_per_sent_s": {
+              "mean": 2.0671,
+              "p50": 1.3966,
+              "p95": 3.7692,
+              "p99": 10.4468,
+              "min": 0.8243,
+              "max": 12.1162
+            },
+            "peak_VRAM_MB": 475.7,
+            "RAM_delta_MB": 7.8,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 1.347,
+            "chrF++": 3.156,
+            "TER": 110.33,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "ko",
+          "language_name": "Korean",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "kor_Hang",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 97.251,
+            "throughput_sent_per_s": 0.185,
+            "throughput_tok_per_s": 9.4,
+            "latency_per_sent_s": {
+              "mean": 5.4028,
+              "p50": 5.1633,
+              "p95": 7.9572,
+              "p99": 7.98,
+              "min": 3.4468,
+              "max": 7.9857
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 3076.2,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 46.764,
+            "chrF++": 39.848,
+            "TER": 82.198,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "ko",
+          "language_name": "Korean",
+          "model": "argos-en-ko (opus-mt via CT2)",
+          "performance": {
+            "load_time_s": 2.538,
+            "install_time_s": 0.0,
+            "warmup_time_s": 2.538,
+            "model_size_MB": 129.7,
+            "n_sentences": 18,
+            "total_time_s": 15.346,
+            "throughput_sent_per_s": 1.173,
+            "latency_per_sent_s": {
+              "mean": 0.8526,
+              "p50": 0.8771,
+              "p95": 1.4975,
+              "p99": 1.557,
+              "min": 0.0,
+              "max": 1.5719
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_delta_MB": 137.7,
+            "device": "cpu",
+            "runtime": "CTranslate2 (INT8)"
+          },
+          "quality": {
+            "BLEU": 35.963,
+            "chrF++": 30.996,
+            "TER": 89.89,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        }
+      },
+      "ta": {
+        "Helsinki-NLP": {
+          "language": "ta",
+          "language_name": "Tamil",
+          "model": "Helsinki-NLP/opus-mt-en-dra",
+          "lang_token": ">>tam<<",
+          "performance": {
+            "load_time_s": 5.893,
+            "model_size_MB": 146.8,
+            "n_sentences": 18,
+            "total_time_s": 23.524,
+            "throughput_sent_per_s": 0.765,
+            "throughput_tok_per_s": 36.7,
+            "latency_per_sent_s": {
+              "mean": 1.3069,
+              "p50": 1.3338,
+              "p95": 2.1283,
+              "p99": 2.1388,
+              "min": 0.3119,
+              "max": 2.1415
+            },
+            "peak_VRAM_MB": 169.3,
+            "RAM_delta_MB": 8.5,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 0.791,
+            "chrF++": 19.092,
+            "TER": 102.49,
+            "ref_type": "gold",
+            "n_pairs": 13
+          }
+        },
+        "NLLB-200": {
+          "language": "ta",
+          "language_name": "Tamil",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "tam_Taml",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 140.242,
+            "throughput_sent_per_s": 0.128,
+            "throughput_tok_per_s": 9.2,
+            "latency_per_sent_s": {
+              "mean": 7.7912,
+              "p50": 7.0808,
+              "p95": 12.5857,
+              "p99": 13.8436,
+              "min": 4.8143,
+              "max": 14.158
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 3073.1,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 1.072,
+            "chrF++": 22.184,
+            "TER": 108.238,
+            "ref_type": "gold",
+            "n_pairs": 13
+          }
+        },
+        "ArgosTranslate": {
+          "language": "ta",
+          "model": "argos-en-ta",
+          "error": "no Argos package for en->ta"
+        }
+      },
+      "te": {
+        "Helsinki-NLP": {
+          "language": "te",
+          "language_name": "Telugu",
+          "model": "Helsinki-NLP/opus-mt-en-dra",
+          "lang_token": ">>tel<<",
+          "performance": {
+            "load_time_s": 5.569,
+            "model_size_MB": 146.8,
+            "n_sentences": 18,
+            "total_time_s": 31.81,
+            "throughput_sent_per_s": 0.566,
+            "throughput_tok_per_s": 33.2,
+            "latency_per_sent_s": {
+              "mean": 1.7672,
+              "p50": 1.5173,
+              "p95": 3.5997,
+              "p99": 3.9467,
+              "min": 0.4821,
+              "max": 4.0334
+            },
+            "peak_VRAM_MB": 172.4,
+            "RAM_delta_MB": 6.3,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 17.112,
+            "chrF++": 45.822,
+            "TER": 77.632,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "te",
+          "language_name": "Telugu",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "tel_Telu",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 132.079,
+            "throughput_sent_per_s": 0.136,
+            "throughput_tok_per_s": 9.3,
+            "latency_per_sent_s": {
+              "mean": 7.3377,
+              "p50": 6.4561,
+              "p95": 11.9496,
+              "p99": 14.0646,
+              "min": 3.7897,
+              "max": 14.5933
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 3066.0,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 39.213,
+            "chrF++": 69.3,
+            "TER": 44.361,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "te",
+          "model": "argos-en-te",
+          "error": "no Argos package for en->te"
+        }
+      },
+      "kn": {
+        "Helsinki-NLP": {
+          "language": "kn",
+          "language_name": "Kannada",
+          "model": "Helsinki-NLP/opus-mt-en-dra",
+          "lang_token": ">>kan<<",
+          "performance": {
+            "load_time_s": 5.548,
+            "model_size_MB": 146.8,
+            "n_sentences": 18,
+            "total_time_s": 40.696,
+            "throughput_sent_per_s": 0.442,
+            "throughput_tok_per_s": 24.8,
+            "latency_per_sent_s": {
+              "mean": 2.2609,
+              "p50": 1.6698,
+              "p95": 4.4972,
+              "p99": 4.5469,
+              "min": 0.7796,
+              "max": 4.5594
+            },
+            "peak_VRAM_MB": 172.6,
+            "RAM_delta_MB": 5.5,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 15.465,
+            "chrF++": 47.863,
+            "TER": 70.717,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "kn",
+          "language_name": "Kannada",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "kan_Knda",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 127.276,
+            "throughput_sent_per_s": 0.141,
+            "throughput_tok_per_s": 9.2,
+            "latency_per_sent_s": {
+              "mean": 7.0709,
+              "p50": 6.509,
+              "p95": 11.5894,
+              "p99": 14.5783,
+              "min": 3.5503,
+              "max": 15.3256
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2839.5,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 54.167,
+            "chrF++": 76.729,
+            "TER": 33.068,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "kn",
+          "model": "argos-en-kn",
+          "error": "no Argos package for en->kn"
+        }
+      },
+      "ml": {
+        "Helsinki-NLP": {
+          "language": "ml",
+          "language_name": "Malayalam",
+          "model": "Helsinki-NLP/opus-mt-en-dra",
+          "lang_token": ">>mal<<",
+          "performance": {
+            "load_time_s": 5.598,
+            "model_size_MB": 146.8,
+            "n_sentences": 18,
+            "total_time_s": 28.755,
+            "throughput_sent_per_s": 0.626,
+            "throughput_tok_per_s": 37.9,
+            "latency_per_sent_s": {
+              "mean": 1.5975,
+              "p50": 1.5716,
+              "p95": 2.4962,
+              "p99": 2.934,
+              "min": 0.7959,
+              "max": 3.0435
+            },
+            "peak_VRAM_MB": 171.3,
+            "RAM_delta_MB": -66.4,
+            "device": "cuda",
+            "dtype": "float16",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 7.776,
+            "chrF++": 40.549,
+            "TER": 82.203,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "NLLB-200": {
+          "language": "ml",
+          "language_name": "Malayalam",
+          "model": "facebook/nllb-200-distilled-600M",
+          "tgt_lang_code": "mal_Mlym",
+          "performance": {
+            "load_time_s": 6.209,
+            "model_size_MB": 2354.3,
+            "n_sentences": 18,
+            "total_time_s": 127.356,
+            "throughput_sent_per_s": 0.141,
+            "throughput_tok_per_s": 9.6,
+            "latency_per_sent_s": {
+              "mean": 7.0753,
+              "p50": 6.3204,
+              "p95": 12.1502,
+              "p99": 13.9342,
+              "min": 4.1491,
+              "max": 14.3801
+            },
+            "peak_VRAM_MB": 0.0,
+            "RAM_MB": 2850.6,
+            "device": "cpu",
+            "dtype": "float32",
+            "num_beams": 4
+          },
+          "quality": {
+            "BLEU": 37.248,
+            "chrF++": 66.577,
+            "TER": 50.847,
+            "ref_type": "silver",
+            "n_pairs": 18
+          }
+        },
+        "ArgosTranslate": {
+          "language": "ml",
+          "model": "argos-en-ml",
+          "error": "no Argos package for en->ml"
+        }
+      }
+    }
+  },
+  "roundtrip": null
+}

@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────
+# voice_lid_stt.py  —  requirements
+# ─────────────────────────────────────────────
+
+# Core audio
+pyaudio>=0.2.13
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# VAD (optional but recommended)
+webrtcvad>=2.0.10
+
+# LID model (ECAPA VoxLingua107)
+speechbrain>=1.0.0
+
+# STT — IndicConformer (NeMo)
+# Note: NeMo has heavy deps; install separately with:
+#   pip install nemo_toolkit[asr]
+# or for GPU:
+#   pip install nemo_toolkit[asr] torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# STT — Whisper (fallback for non-Indic / if NeMo unavailable)
+openai-whisper>=20231117
+
+# Torch (CPU default; swap cu118/cu121 for GPU)
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers>=4.38.0

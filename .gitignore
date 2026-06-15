@@ -1,0 +1,138 @@
+# =========================
+# ML / AI (heavy artifacts)
+# =========================
+models_cache/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# =========================
+# Audio files (never commit)
+# =========================
+*.wav
+*.mp3
+*.flac
+
+# =========================
+# Output folders (ANYWHERE)
+# Ignore contents, not folder
+# =========================
+**/*output*/**
+**/*outputs*/**
+
+# Allow placeholder files
+!**/*output*/.gitkeep
+!**/*outputs*/.gitkeep
+
+# =========================
+# Python
+# =========================
+venv/
+__pycache__/
+*.pyc
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE (optional but smart)
+# =========================
+.vscode/
+.idea/
+
+venv/
+audio_cache/
+models_cache/
+
+*.wav
+*.mp3
+*.flac
+
+*.pt
+*.pth
+*.bin
+*.onnx
+
+__pycache__/
+.ipynb_checkpoints/
+# Virtual environments
+venv/
+.venv/
+*/venv/
+*/.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model caches
+models_cache/
+audio_cache/
+
+# Large model files
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Audio
+*.wav
+*.mp3
+*.flac
+
+# Virtual environments
+venv/
+.venv/
+*/venv/
+*/.venv/
+
+# HuggingFace / model caches
+model_cache/
+models_cache/
+pretrained_models/
+
+# Model files
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Audio
+*.wav
+*.mp3
+*.flac
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# =========================
+# Web scraper (web scrap/) — Node.js
+# =========================
+# Dependencies
+web scrap/**/node_modules/
+
+# Scraper outputs (keep .gitkeep placeholders)
+web scrap/scraper/output/*.json
+web scrap/scraper/output/*.csv
+web scrap/scraper/output/*.ndjson
+web scrap/scraper/output/prompts/
+
+# Screenshots (keep .gitkeep placeholder)
+web scrap/scraper/screenshots/*.png
+
+# Saved browser session / auth state (SECRET — never commit)
+web scrap/scraper/auth/
+
+# Logs
+web scrap/**/*.log
+web scrap/**/npm-debug.log*

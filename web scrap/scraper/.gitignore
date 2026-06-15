@@ -1,0 +1,10 @@
+node_modules/
+output/*.json
+output/*.csv
+output/*.ndjson
+output/prompts/
+screenshots/*.png
+auth/
+*.log
+.env
+.DS_Store

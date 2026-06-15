@@ -1,0 +1,23 @@
+{
+  "kn": {
+    "test_audio\\kn\\sample_1.wav": "ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",
+    "test_audio\\kn\\sample_2.wav": "ಬೆಂಗಳೂರು ಕರ್ನಾಟಕದ ರಾಜಧಾನಿ.",
+    "test_audio\\kn\\sample_3.wav": "ಇಂದು ಹವಾಮಾನ ತುಂಬಾ ಚಳಿಯಾಗಿದೆ.",
+    "test_audio\\kn\\sample_4.wav": "ಕನ್ನಡ ಒಂದು ಸುಂದರ ಭಾಷೆ.",
+    "test_audio\\kn\\sample_5.wav": "ನಾನು ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ವ್ಯಾಯಾಮ ಮಾಡುತ್ತೇನೆ."
+  },
+  "ta": {
+    "test_audio\\ta\\sample_1.wav": "வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "test_audio\\ta\\sample_2.wav": "சென்னை தமிழ்நாட்டின் தலைநகரம்.",
+    "test_audio\\ta\\sample_3.wav": "இன்று வானிலை மிகவும் சூடாக உள்ளது.",
+    "test_audio\\ta\\sample_4.wav": "தமிழ் மொழி மிகவும் பழமையான மொழி.",
+    "test_audio\\ta\\sample_5.wav": "நான் தினமும் காலையில் உடற்பயிற்சி செய்கிறேன்."
+  },
+  "hi": {
+    "test_audio\\hi\\sample_1.wav": "नमस्ते, आप कैसे हैं?",
+    "test_audio\\hi\\sample_2.wav": "दिल्ली भारत की राजधानी है।",
+    "test_audio\\hi\\sample_3.wav": "आज मौसम बहुत ठंडा है।",
+    "test_audio\\hi\\sample_4.wav": "हिंदी एक राष्ट्रीय भाषा है।",
+    "test_audio\\hi\\sample_5.wav": "मैं हर सुबह व्यायाम करता हूँ।"
+  }
+}

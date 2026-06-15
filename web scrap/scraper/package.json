@@ -1,0 +1,19 @@
+{
+  "name": "youmind-scraper",
+  "version": "1.0.0",
+  "description": "Playwright-based scraper for youmind.com/use-cases with X.com as a sandbox test target",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "scrape:youmind": "node scrapers/youmind.js",
+    "scrape:x": "node scrapers/x-test.js",
+    "x:login": "node scrapers/x-login.js",
+    "watch:prompts": "node scrapers/x-prompt-watch.js",
+    "watch:trending": "node scrapers/x-prompt-watch.js --mode=trending",
+    "scrape:all": "npm run scrape:x && npm run scrape:youmind"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

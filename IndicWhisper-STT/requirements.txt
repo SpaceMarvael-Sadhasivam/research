@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.0+cu121
+torchaudio==2.4.0+cu121
+transformers==4.45.2
+accelerate==0.34.2
+huggingface_hub==0.25.1
+soundfile==0.12.1
+librosa==0.10.2
+numpy<2
+
+# Audio generation (run `python generate_audio.py` to fill missing langs)
+gTTS==2.5.4
+imageio-ffmpeg==0.5.1

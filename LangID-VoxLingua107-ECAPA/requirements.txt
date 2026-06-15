@@ -1,0 +1,13 @@
+# speechbrain pinned to 0.5.x: 1.x has a Windows-broken lazy import of k2_fsa
+# that fires when this model's hparams instantiate Xvector. 0.5.16 calls
+# torchaudio.set_audio_backend(), which torchaudio>=2.2 removed, so we also pin
+# torch+torchaudio to 2.1.x.
+speechbrain==0.5.16
+torch==2.1.2
+torchaudio==2.1.2
+# torch 2.1 was built against numpy 1.x
+numpy<2
+# speechbrain 0.5.16 calls hf_hub_download(use_auth_token=...), removed in HF Hub 0.26
+huggingface_hub<0.26
+soundfile
+librosa
